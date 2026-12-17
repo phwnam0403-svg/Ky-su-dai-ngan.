@@ -1,0 +1,8 @@
+{
+  "name": "Tây Quảng Ngãi — Ký Sự Đại Ngàn",
+  "description": "Trang giới thiệu và phim AI kể chuyện văn hóa Tây Quảng Ngãi theo hành trình Nhà Rông, Cồng Chiêng, Cây Nêu và Múa Xoang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
